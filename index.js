@@ -1,23 +1,11 @@
 import { randomUUID } from 'node:crypto';
+import z from '@deepseek-ai/schemastery';
 import { buildInstruction, parseGenerateArgs } from './lib.js';
 
-export const Config = {
-  type: 'object',
-  properties: {
-    confluenceSpaceKey: {
-      type: 'string',
-      title: '默认 Confluence 空间',
-      description: '三份文档写入的空间 key（如 TEAM）',
-      default: '',
-    },
-    jiraProjectKey: {
-      type: 'string',
-      title: '默认 Jira 项目',
-      description: 'Epic/Story/子任务建到的项目 key（如 PROJ）',
-      default: '',
-    },
-  },
-};
+export const Config = z.object({
+  confluenceSpaceKey: z.string().default(''),
+  jiraProjectKey: z.string().default(''),
+});
 
 export const inject = ['commands'];
 
