@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "项目工作台",
+    "description": "输入项目名和产品需求，一键生成 Confluence 文档（PRD/设计/QA）与 Jira 任务（Epic/Story/子任务）。"
+  }
+}

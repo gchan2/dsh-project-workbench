@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Project Workbench",
+    "description": "Enter a project name and requirements to generate Confluence docs (PRD/design/QA) and Jira tasks (Epic/Story/subtask) in one click."
+  }
+}
