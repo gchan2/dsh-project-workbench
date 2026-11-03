@@ -1,4 +1,4 @@
-import { createUserMessage } from '@deepseek-ai/dsh-llm';
+import { randomUUID } from 'node:crypto';
 import { buildInstruction, parseGenerateArgs } from './lib.js';
 
 export const Config = {
@@ -21,6 +21,14 @@ export const Config = {
 
 export const inject = ['commands'];
 
+function deepFreeze(value) {
+  if (value && typeof value === 'object') {
+    for (const key of Object.keys(value)) deepFreeze(value[key]);
+    Object.freeze(value);
+  }
+  return value;
+}
+
 export function apply(ctx, config) {
   ctx.commands.register({
     name: 'project-workbench',
@@ -37,7 +45,9 @@ export function apply(ctx, config) {
       }
 
       const instruction = buildInstruction(parsed.projectName, parsed.requirements, { space, project });
-      const message = createUserMessage({
+      const message = deepFreeze({
+        id: randomUUID(),
+        role: 'user',
         content: [{ type: 'text', text: instruction }],
         source: { kind: 'user' },
       });

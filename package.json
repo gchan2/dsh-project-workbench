@@ -10,9 +10,6 @@
     "./icon": "./icon.svg"
   },
   "files": ["index.js", "lib.js", "client.js", "cordis.patch.yml", "locale/*.json", "icon.svg"],
-  "dependencies": {
-    "@deepseek-ai/dsh-llm": "0.2.1-rc.5"
-  },
   "dsh": {
     "bundle": { "patch": "./cordis.patch.yml" },
     "client": {
