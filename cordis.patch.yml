@@ -2,5 +2,5 @@
     - id: project-workbench
       name: '@local/project-workbench'
       config:
-        confluenceSpaceKey: ''
-        jiraProjectKey: ''
+        confluenceSpaceKey: '~5570580368e440758943ef9900f2571c7ae966'
+        jiraProjectKey: 'KAN'
