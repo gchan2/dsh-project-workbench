@@ -1,3 +1,6 @@
 - insert:
     - id: project-workbench
       name: '@local/project-workbench'
+      config:
+        confluenceSpaceKey: ''
+        jiraProjectKey: ''

@@ -1,11 +1,5 @@
 import { randomUUID } from 'node:crypto';
-import z from '@deepseek-ai/schemastery';
 import { buildInstruction, parseGenerateArgs } from './lib.js';
-
-export const Config = z.object({
-  confluenceSpaceKey: z.string().default(''),
-  jiraProjectKey: z.string().default(''),
-});
 
 export const inject = ['commands'];
 
