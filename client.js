@@ -21,7 +21,7 @@ window.__ModuleLoader__.load({
     }
 
     return {
-      inject: ['slots'],
+      inject: ['slots', 'remote'],
       apply(ctx) {
         function ProjectWorkbenchPanel(props) {
           const useSessions = props && props.useSessions;
